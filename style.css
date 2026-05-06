@@ -1,0 +1,321 @@
+:root {
+  --school-primary: #155e75;
+  --school-primary-dark: #0f3f4f;
+  --school-accent: #f4b942;
+  --school-ink: #0b2231;
+  --school-bg: #f5f8fb;
+  --school-panel: #ffffff;
+}
+
+body {
+  background:
+    radial-gradient(circle at 8% 10%, rgba(21, 94, 117, 0.16), transparent 32%),
+    radial-gradient(circle at 92% 92%, rgba(244, 185, 66, 0.18), transparent 35%),
+    var(--school-bg);
+  color: var(--school-ink);
+}
+
+.navbar-custom {
+  background: linear-gradient(135deg, #1d6e86 0%, #0f3f4f 75%);
+  box-shadow: 0 8px 24px rgba(15, 63, 79, 0.35);
+}
+
+.brand-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  text-decoration: none;
+  color: #fff;
+}
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 0.65rem;
+  font-weight: 800;
+  font-size: 0.78rem;
+  letter-spacing: 0.03em;
+  color: #0b2231;
+  background: linear-gradient(160deg, #ffe6ac, #f4b942);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.55);
+}
+
+.brand-text {
+  display: grid;
+  line-height: 1;
+}
+
+.brand-title {
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: 0.015em;
+}
+
+.brand-subtitle {
+  margin-top: 0.17rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.76);
+}
+
+.navbar .nav-link {
+  border-radius: 999px;
+  padding-inline: 0.75rem;
+}
+
+.navbar .nav-link:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.dashboard-card,
+.student-card {
+  border: 1px solid rgba(15, 34, 49, 0.06);
+  background: var(--school-panel);
+  box-shadow: 0 12px 35px rgba(15, 23, 42, 0.08);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.dashboard-card:hover,
+.student-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.14);
+}
+
+.main-fade {
+  animation: fadeIn 420ms ease both;
+}
+
+.hero-banner {
+  background:
+    linear-gradient(140deg, rgba(255, 255, 255, 0.08), transparent),
+    linear-gradient(135deg, #1d6e86, #0f3f4f);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.metric-kicker {
+  letter-spacing: 0.08em;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+}
+
+.react-widget {
+  border: 1px solid rgba(15, 34, 49, 0.08);
+  border-radius: 1rem;
+  padding: 1rem;
+  background: #fff;
+}
+
+.react-board {
+  background:
+    radial-gradient(circle at top right, rgba(21, 94, 117, 0.08), transparent 45%),
+    #fff;
+}
+
+.board-head {
+  display: grid;
+  gap: 0.35rem;
+  margin-bottom: 0.9rem;
+}
+
+.board-badge {
+  align-self: start;
+  display: inline-block;
+  background: rgba(244, 185, 66, 0.2);
+  color: #7a5406;
+  border-radius: 999px;
+  padding: 0.22rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.alert-list {
+  display: grid;
+  gap: 0.7rem;
+  margin-bottom: 0.95rem;
+}
+
+.alert-item {
+  border: 1px solid rgba(15, 34, 49, 0.08);
+  border-left-width: 4px;
+  border-radius: 0.9rem;
+  padding: 0.7rem 0.8rem 0.75rem;
+  background: #fdfefe;
+}
+
+.alert-high {
+  border-left-color: #d9534f;
+}
+
+.alert-medium {
+  border-left-color: #f0ad4e;
+}
+
+.alert-low {
+  border-left-color: #198754;
+}
+
+.alert-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.2rem;
+}
+
+.alert-level {
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.alert-time {
+  font-size: 0.72rem;
+  color: #5d7282;
+}
+
+.alert-title {
+  font-size: 0.95rem;
+  color: #0f2e40;
+}
+
+.alert-body {
+  font-size: 0.84rem;
+  color: #4f6677;
+  line-height: 1.35;
+}
+
+.react-chip {
+  border-radius: 999px;
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.2rem 0.7rem;
+  background: rgba(21, 94, 117, 0.12);
+  color: var(--school-primary-dark);
+}
+
+.sparkline {
+  display: grid;
+  gap: 0.45rem;
+  margin-top: 0.75rem;
+}
+
+.sparkline span {
+  display: block;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #1d6e86, #29a2be);
+  height: 0.45rem;
+}
+
+.field-status {
+  min-height: 1.25rem;
+  font-size: 0.875rem;
+}
+
+.field-status.valid {
+  color: #198754;
+}
+
+.field-status.invalid {
+  color: #dc3545;
+}
+
+.student-thumb {
+  height: 54px;
+  width: 54px;
+  object-fit: cover;
+}
+
+.sortable {
+  cursor: pointer;
+  user-select: none;
+}
+
+.login-shell {
+  background: linear-gradient(165deg, rgba(29, 110, 134, 0.14), rgba(244, 185, 66, 0.14));
+}
+
+.login-layout {
+  max-width: 1050px;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 1rem;
+}
+
+.login-showcase {
+  border-radius: 1rem;
+  border: 1px solid rgba(15, 34, 49, 0.1);
+  background:
+    linear-gradient(145deg, rgba(29, 110, 134, 0.95), rgba(15, 63, 79, 0.95)),
+    radial-gradient(circle at 80% 20%, rgba(255, 255, 255, 0.2), transparent 45%);
+  padding: 2rem;
+  color: #fff;
+  box-shadow: 0 18px 38px rgba(10, 30, 44, 0.25);
+}
+
+.login-headline {
+  font-size: clamp(1.45rem, 2.8vw, 2rem);
+  line-height: 1.2;
+  font-weight: 800;
+  margin-bottom: 0.75rem;
+}
+
+.login-copy {
+  color: rgba(255, 255, 255, 0.82);
+  max-width: 36ch;
+}
+
+.login-card {
+  border-radius: 1rem;
+}
+
+.login-input {
+  border-radius: 0.7rem;
+  min-height: 2.8rem;
+}
+
+.login-title {
+  font-family: "Segoe UI", "Trebuchet MS", sans-serif;
+  letter-spacing: 0.01em;
+}
+
+@media (max-width: 576px) {
+  .brand-mark {
+    width: 2rem;
+    height: 2rem;
+    font-size: 0.72rem;
+  }
+
+  .brand-title {
+    font-size: 0.98rem;
+  }
+
+  .brand-subtitle {
+    font-size: 0.62rem;
+  }
+}
+
+@media (max-width: 992px) {
+  .login-layout {
+    grid-template-columns: 1fr;
+    max-width: 560px;
+  }
+
+  .login-showcase {
+    padding: 1.35rem;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
